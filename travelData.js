@@ -23,8 +23,8 @@ window.TRAVEL_DATA = [
       "舊表11人；網頁檔名19980301不能證明日期；展示用2011相片不可歸入",
       "早期列表部分日期為月初，精確日期仍待確認。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。",
-      "原協作頁面明載影音及相片為展示用，故不當作1998年實際照片或影片。"
+      "原協作頁面明載影音及相片為展示用，故不當作1998年實際照片或影片。",
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -42,7 +42,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 10,
     "confirmedOther": 1,
-    "unknownOriginal": 22
+    "unknownOriginal": 0
   },
   {
     "id": 2,
@@ -68,7 +68,7 @@ window.TRAVEL_DATA = [
       "冬季；舊表16人；精確日期待確認",
       "列表為1999-06-01，舊網標示冬季，日期待確認。",
       "早期列表部分日期為月初，精確日期仍待確認。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -321,7 +321,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 16,
     "confirmedOther": 0,
-    "unknownOriginal": 16,
+    "unknownOriginal": 0,
     "coverThumb": "photos/02/ce7c053990cf4c4e-s.jpg"
   },
   {
@@ -349,7 +349,7 @@ window.TRAVEL_DATA = [
       "早期列表部分日期為月初，精確日期仍待確認。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "未取得獨立原始遊記，待補。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -358,7 +358,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 10,
     "confirmedOther": 1,
-    "unknownOriginal": 22
+    "unknownOriginal": 0
   },
   {
     "id": 4,
@@ -385,7 +385,7 @@ window.TRAVEL_DATA = [
       "早期列表部分日期為月初，精確日期仍待確認。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "未取得獨立原始遊記，待補。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -394,7 +394,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 11,
     "confirmedOther": 0,
-    "unknownOriginal": 21
+    "unknownOriginal": 0
   },
   {
     "id": 5,
@@ -422,7 +422,7 @@ window.TRAVEL_DATA = [
       "列表總人數 14，先前考證 15。",
       "依遊記及出席表暫採 15 人。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -456,7 +456,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 13,
     "confirmedOther": 2,
-    "unknownOriginal": 19
+    "unknownOriginal": 0
   },
   {
     "id": 6,
@@ -483,7 +483,7 @@ window.TRAVEL_DATA = [
       "早期列表部分日期為月初，精確日期仍待確認。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "未取得獨立原始遊記，待補。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -492,7 +492,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 10,
     "confirmedOther": 2,
-    "unknownOriginal": 22
+    "unknownOriginal": 0
   },
   {
     "id": 7,
@@ -515,7 +515,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-07-2002nian11yue.html；travel.rar::travel/8-2member.htm；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg；travel.rar::travel/91年度逢甲文服畢業伙伴年度旅遊(第七次)計畫書.doc",
     "notes": [
       "91年度計畫書11/2–3；遊記11/3圓滿落幕",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -1713,7 +1713,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 11,
     "confirmedOther": 0,
-    "unknownOriginal": 21,
+    "unknownOriginal": 0,
     "coverThumb": "photos/07/ed2aa78fc67e620c-s.jpg"
   },
   {
@@ -1738,7 +1738,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/20030222.html；travel.rar::travel/8-2member.htm；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg",
     "notes": [
       "遊記明記02/22、23及19人；部分舊相機EXIF為2002年5月，與文字不符",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -3730,7 +3730,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 16,
     "confirmedOther": 3,
-    "unknownOriginal": 13,
+    "unknownOriginal": 0,
     "coverThumb": "photos/08/4fb22acd18da4587-s.jpg"
   },
   {
@@ -3760,8 +3760,8 @@ window.TRAVEL_DATA = [
       "採行前通知與122張舊照片日期。",
       "列表總人數 9，先前考證 10。",
       "依遊記及出席表暫採 10 人。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。",
-      "第9次相簿由舊站300張整理為100張精選：去除畫面重複版本及相似照片，保留原代表合照、團體照及行程紀錄；原始檔保留於舊站備份。"
+      "第9次相簿由舊站300張整理為100張精選：去除畫面重複版本及相似照片，保留原代表合照、團體照及行程紀錄；原始檔保留於舊站備份。",
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -4698,7 +4698,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 8,
     "confirmedOther": 2,
-    "unknownOriginal": 24,
+    "unknownOriginal": 0,
     "coverThumb": "photos/09/ae6ea56f722e7746.jpg"
   },
   {
@@ -4723,7 +4723,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "舊表12人；慈灑睡過頭未參加；行前規劃不等同實到",
       "代表照為多人活動合照初選，不保證全員。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -4816,7 +4816,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 11,
     "confirmedOther": 1,
-    "unknownOriginal": 20,
+    "unknownOriginal": 0,
     "coverThumb": "photos/10/dc16a97b1cf9cb00-s.jpg"
   },
   {
@@ -4843,7 +4843,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "行前15人，歷史圖15；名單屬行前確認，非逐人實到證明",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -4861,7 +4861,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 0,
     "confirmedOther": 0,
-    "unknownOriginal": 32
+    "unknownOriginal": 0
   },
   {
     "id": 12,
@@ -4886,7 +4886,7 @@ window.TRAVEL_DATA = [
       "泡茶之旅回憶錄日期；外部相簿及論壇截圖待補",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -4940,7 +4940,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 2,
     "confirmedOther": 0,
-    "unknownOriginal": 30
+    "unknownOriginal": 0
   },
   {
     "id": 13,
@@ -4965,7 +4965,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "相片EXIF支持11/11–12；2011為遊記轉載時間",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -5031,7 +5031,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 2,
     "confirmedOther": 0,
-    "unknownOriginal": 30,
+    "unknownOriginal": 0,
     "coverThumb": "photos/13/a80ae93b1648cc25-s.jpg"
   },
   {
@@ -5056,7 +5056,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-14-2007nian9yue-miao-li-xiao-xue-ba-du-jia-cun.html；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg",
     "notes": [
       "原始參加人員13組，24大8小，歷史圖同值；泡湯行程取消",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -5369,7 +5369,7 @@ window.TRAVEL_DATA = [
     ],
     "confirmedOriginal": 15,
     "confirmedOther": 1,
-    "unknownOriginal": 17,
+    "unknownOriginal": 0,
     "coverThumb": "photos/14/ca7d595614bc4802-s.jpg"
   },
   {
@@ -5394,7 +5394,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "遊記與相片日期；住宿敘述未能涵蓋全部參加者",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -5474,9 +5474,9 @@ window.TRAVEL_DATA = [
     ],
     "links": [],
     "families": [],
-    "confirmedOriginal": 7,
+    "confirmedOriginal": 6,
     "confirmedOther": 2,
-    "unknownOriginal": 25,
+    "unknownOriginal": 0,
     "coverThumb": "photos/15/f6600efad9cdbab0-s.jpg"
   },
   {
@@ -5502,7 +5502,7 @@ window.TRAVEL_DATA = [
       "11張EXIF支持12/27–28；另1張11/22，日期暫採照片證據",
       "代表照為多人活動合照初選，不保證全員。",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -5631,7 +5631,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 1,
     "confirmedOther": 0,
-    "unknownOriginal": 31,
+    "unknownOriginal": 0,
     "coverThumb": "photos/16/98073cdcbb4c4595-s.jpg"
   },
   {
@@ -5659,7 +5659,7 @@ window.TRAVEL_DATA = [
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "未取得獨立原始遊記，待補。",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -5668,7 +5668,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 0,
     "confirmedOther": 0,
-    "unknownOriginal": 32
+    "unknownOriginal": 0
   },
   {
     "id": 18,
@@ -5693,7 +5693,7 @@ window.TRAVEL_DATA = [
       "檔名20110305僅供查證；相簿外連",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "全場人數尚無明確資料。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -5713,7 +5713,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 0,
     "confirmedOther": 0,
-    "unknownOriginal": 32
+    "unknownOriginal": 0
   },
   {
     "id": 19,
@@ -5737,7 +5737,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no19201111.html；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no19201111/9d741426023b4d53cb3396eacf1dff5b.jpg",
     "notes": [
       "家庭表13組，包含兩戶僅週六下午到；圖表44，遊記支持部分出席",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -5953,7 +5953,7 @@ window.TRAVEL_DATA = [
     ],
     "confirmedOriginal": 14,
     "confirmedOther": 0,
-    "unknownOriginal": 18,
+    "unknownOriginal": 0,
     "coverThumb": "photos/19/79fc088accc03864-s.jpg"
   },
   {
@@ -5979,7 +5979,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "11/24檔名與照片時間相符；次日依週末行程；歷史圖38",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6029,7 +6029,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 2,
     "confirmedOther": 0,
-    "unknownOriginal": 30
+    "unknownOriginal": 0
   },
   {
     "id": 21,
@@ -6056,7 +6056,7 @@ window.TRAVEL_DATA = [
       "出遊列表日期 2013-10-26；先前考證 2013-10-05。",
       "暫採最新列表日期；待確認。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6155,7 +6155,7 @@ window.TRAVEL_DATA = [
     ],
     "confirmedOriginal": 5,
     "confirmedOther": 0,
-    "unknownOriginal": 27
+    "unknownOriginal": 0
   },
   {
     "id": 22,
@@ -6181,7 +6181,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "檔名與週末敘述；日期暫採；歷史圖36",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6199,7 +6199,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 7,
     "confirmedOther": 2,
-    "unknownOriginal": 25
+    "unknownOriginal": 0
   },
   {
     "id": 23,
@@ -6224,7 +6224,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "歷史圖47；外連Google+相簿未匯出",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6247,7 +6247,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 0,
     "confirmedOther": 0,
-    "unknownOriginal": 32
+    "unknownOriginal": 0
   },
   {
     "id": 24,
@@ -6271,7 +6271,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "標題檔名6–7日、6日EXIF；歷史圖47",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6301,7 +6301,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 6,
     "confirmedOther": 2,
-    "unknownOriginal": 26
+    "unknownOriginal": 0
   },
   {
     "id": 25,
@@ -6327,7 +6327,7 @@ window.TRAVEL_DATA = [
       "檔名2016-12-10，精確日期待確認；Facebook活動外連",
       "主要縣市參考藍鵲莊園官網：https://bmr.bluemagpie.com.tw/；露營依原出遊列表帳數。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6350,7 +6350,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 0,
     "confirmedOther": 0,
-    "unknownOriginal": 32
+    "unknownOriginal": 0
   },
   {
     "id": 26,
@@ -6375,7 +6375,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "原文日期；住宿規劃表不可直接當實到名單",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6396,7 +6396,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 4,
     "confirmedOther": 1,
-    "unknownOriginal": 28
+    "unknownOriginal": 0
   },
   {
     "id": 27,
@@ -6420,7 +6420,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-27-2017-12-miao-li-bu-yuan-shan-zhuang.html",
     "notes": [
       "遊記有12/17截稿，不能當出遊日期；巧遇別團不直接計入本場",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6448,7 +6448,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 11,
     "confirmedOther": 0,
-    "unknownOriginal": 21,
+    "unknownOriginal": 0,
     "coverThumb": "photos/27/1b50256262963d91-s.jpg"
   },
   {
@@ -6474,7 +6474,7 @@ window.TRAVEL_DATA = [
       "遊記七戶不等於七人",
       "名稱採最新列表「土牧驛健康農莊」，原標題土木驛。",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6494,7 +6494,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 7,
     "confirmedOther": 1,
-    "unknownOriginal": 25
+    "unknownOriginal": 0
   },
   {
     "id": 29,
@@ -6519,7 +6519,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "遊記明記日期；抽籤得主不必然到場",
       "代表團體合照待補；相簿中其他照片不自動當成團體照。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [],
     "cover": null,
@@ -6539,7 +6539,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 2,
     "confirmedOther": 0,
-    "unknownOriginal": 30
+    "unknownOriginal": 0
   },
   {
     "id": 30,
@@ -6563,7 +6563,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-2021-01-miao-li-fei-niu-mu-chang.html",
     "notes": [
       "原文家庭表33過夜＋坤霖2大＋政穎1大（文中描述短暫到場）",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6685,7 +6685,7 @@ window.TRAVEL_DATA = [
     ],
     "confirmedOriginal": 12,
     "confirmedOther": 1,
-    "unknownOriginal": 20,
+    "unknownOriginal": 0,
     "coverThumb": "photos/30/c85630df6efe7ec0-s.jpg"
   },
   {
@@ -6710,7 +6710,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/No31202202_.html；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/No31202202 /5cb47309dd0debc470ff03da2c588f65.jpg",
     "notes": [
       "家庭名單合計45，遊記45；第33次回顧上次19小，26大據此推算；分類仍待直接佐證",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6862,7 +6862,7 @@ window.TRAVEL_DATA = [
     ],
     "confirmedOriginal": 14,
     "confirmedOther": 2,
-    "unknownOriginal": 16,
+    "unknownOriginal": 0,
     "coverThumb": "photos/31/7526419c452fb5dd-s.jpg"
   },
   {
@@ -6888,7 +6888,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "月份確定；立文與信男未出席，抽到主辦不等於有到場",
       "舊站標題11月，列表12月16日，暫採列表。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6922,7 +6922,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 8,
     "confirmedOther": 0,
-    "unknownOriginal": 22,
+    "unknownOriginal": 0,
     "coverThumb": "photos/32/56bf0ce4d7d2eddf-s.jpg"
   },
   {
@@ -6948,7 +6948,7 @@ window.TRAVEL_DATA = [
     "notes": [
       "遊船30人，宗顯稍後加入，整場至少31；10小來自遊記，不能把遊船數當總人數",
       "列表20大20小，舊遊記提及遊船30人、10小，統計暫依列表；分項待確認。",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -6985,7 +6985,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 12,
     "confirmedOther": 0,
-    "unknownOriginal": 20,
+    "unknownOriginal": 0,
     "coverThumb": "photos/33/708688dbda2d8ec9-s.jpg"
   },
   {
@@ -7010,7 +7010,7 @@ window.TRAVEL_DATA = [
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/No34 20250802_.html",
     "notes": [
       "原文8/2及次日；淑鈞僅第二日午餐亦計部分出席",
-      "部分原社團夥伴出席狀態待確認；未記載不等同缺席。"
+      "出席狀態採站長修正的出席矩陣；未出席依該矩陣呈現。"
     ],
     "photos": [
       {
@@ -7074,7 +7074,7 @@ window.TRAVEL_DATA = [
     "families": [],
     "confirmedOriginal": 9,
     "confirmedOther": 0,
-    "unknownOriginal": 23,
+    "unknownOriginal": 0,
     "coverThumb": "photos/34/efc42f001bb73411-s.jpg"
   },
   {
