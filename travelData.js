@@ -8895,17 +8895,144 @@ window.TRAVEL_DATA = [
     "kids": 8,
     "total": 23,
     "rawCount": "15大8小",
-    "source": "文服出遊列表.xlsx；天覺於2026-12-13補充家庭出席名單；場地定位：https://foutw.rezio.shop/zh-TW/product/TEACEREMONY；https://www.abic.com.tw/place/view/id/16108",
+    "source": "文服出遊列表.xlsx；天覺於2026-12-13補充家庭出席名單；場地定位：https://foutw.rezio.shop/zh-TW/product/TEACEREMONY；https://www.abic.com.tw/place/view/id/16108；天覺於2026-12-13提供第35次出遊照片（Photos-1-001 (1).zip）",
     "notes": [
       "天覺補充完整家庭名單後，15位大人＋8位小孩＝23人，與原始列表一致。",
-      "主要目的地依同名鳳凰自然教育園區住宿場地定位至南投縣鹿谷鄉；詳細行程與合照尚待補充。",
+      "主要目的地依同名鳳凰自然教育園區住宿場地定位至南投縣鹿谷鄉；詳細行程尚待補充。",
       "信男配偶未提供姓名；依名冊資格，已明確列名的原社團夥伴9位，其他大人6位。",
-      "代表團體合照待補；相簿中其他照片不自動當成團體照。",
       "未取得獨立原始遊記，待補。",
-      "出遊日期採原表，12月13日為兩天一夜規則所得結束日期。"
+      "出遊日期採原表，12月13日為兩天一夜規則所得結束日期。",
+      "2026-12-13 天覺補充14張照片；以車籠埔斷層保存園區前的團體照（1797170230168.jpg）為代表封面，另一張團體照一併保留。照片可佐證到訪園區，不據此推定每位人物身分。"
     ],
-    "photos": [],
-    "cover": null,
+    "photos": [
+      {
+        "id": "T35P01",
+        "src": "photos/35/5d4fdd3a2d0dbd14.jpg",
+        "thumb": "photos/35/5d4fdd3a2d0dbd14-s.jpg",
+        "width": 1280,
+        "height": 960,
+        "source": "天覺補充",
+        "original": "1797170230168.jpg"
+      },
+      {
+        "id": "T35P02",
+        "src": "photos/35/6f0e65c16b7d05b0.jpg",
+        "thumb": "photos/35/6f0e65c16b7d05b0-s.jpg",
+        "width": 1280,
+        "height": 960,
+        "source": "天覺補充",
+        "original": "1797170224258.jpg"
+      },
+      {
+        "id": "T35P03",
+        "src": "photos/35/79a127e9bc213eef.jpg",
+        "thumb": "photos/35/79a127e9bc213eef-s.jpg",
+        "width": 960,
+        "height": 1280,
+        "source": "天覺補充",
+        "original": "1797170237238.jpg"
+      },
+      {
+        "id": "T35P04",
+        "src": "photos/35/536b6f57ce397fcf.jpg",
+        "thumb": "photos/35/536b6f57ce397fcf-s.jpg",
+        "width": 1400,
+        "height": 1049,
+        "source": "天覺補充",
+        "original": "1797170244900.jpg"
+      },
+      {
+        "id": "T35P05",
+        "src": "photos/35/ebe852642085adc5.jpg",
+        "thumb": "photos/35/ebe852642085adc5-s.jpg",
+        "width": 960,
+        "height": 1706,
+        "source": "天覺補充",
+        "original": "1797170254550.jpg"
+      },
+      {
+        "id": "T35P06",
+        "src": "photos/35/e8a96d3d7aa81f5e.jpg",
+        "thumb": "photos/35/e8a96d3d7aa81f5e-s.jpg",
+        "width": 960,
+        "height": 1706,
+        "source": "天覺補充",
+        "original": "1797170257519.jpg"
+      },
+      {
+        "id": "T35P07",
+        "src": "photos/35/15f10d4c95e8b579.jpg",
+        "thumb": "photos/35/15f10d4c95e8b579-s.jpg",
+        "width": 1280,
+        "height": 960,
+        "source": "天覺補充",
+        "original": "1797170261739.jpg"
+      },
+      {
+        "id": "T35P08",
+        "src": "photos/35/16a5b00a05775e45.jpg",
+        "thumb": "photos/35/16a5b00a05775e45-s.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "天覺補充",
+        "original": "1797170262482.jpg"
+      },
+      {
+        "id": "T35P09",
+        "src": "photos/35/49fea4cc38421288.jpg",
+        "thumb": "photos/35/49fea4cc38421288-s.jpg",
+        "width": 1280,
+        "height": 720,
+        "source": "天覺補充",
+        "original": "1797170263094.jpg"
+      },
+      {
+        "id": "T35P10",
+        "src": "photos/35/d25449f99dcbc8de.jpg",
+        "thumb": "photos/35/d25449f99dcbc8de-s.jpg",
+        "width": 960,
+        "height": 1280,
+        "source": "天覺補充",
+        "original": "1797170265738.jpg"
+      },
+      {
+        "id": "T35P11",
+        "src": "photos/35/63477cc1a7f5b698.jpg",
+        "thumb": "photos/35/63477cc1a7f5b698-s.jpg",
+        "width": 1920,
+        "height": 1440,
+        "source": "天覺補充",
+        "original": "IMG20261212213705.jpg"
+      },
+      {
+        "id": "T35P12",
+        "src": "photos/35/7da81ed64bb4f0ed.jpg",
+        "thumb": "photos/35/7da81ed64bb4f0ed-s.jpg",
+        "width": 1920,
+        "height": 1440,
+        "source": "天覺補充",
+        "original": "IMG20261212213746.jpg"
+      },
+      {
+        "id": "T35P13",
+        "src": "photos/35/438c3ee38180cf65.jpg",
+        "thumb": "photos/35/438c3ee38180cf65-s.jpg",
+        "width": 1920,
+        "height": 1440,
+        "source": "天覺補充",
+        "original": "IMG20261213074248.jpg"
+      },
+      {
+        "id": "T35P14",
+        "src": "photos/35/98262ad73617f03c.jpg",
+        "thumb": "photos/35/98262ad73617f03c-s.jpg",
+        "width": 1440,
+        "height": 1920,
+        "source": "天覺補充",
+        "original": "IMG20261213074455.jpg"
+      }
+    ],
+    "cover": "photos/35/5d4fdd3a2d0dbd14.jpg",
     "articles": [],
     "links": [],
     "families": [
@@ -8978,7 +9105,8 @@ window.TRAVEL_DATA = [
     "confirmedOther": 2,
     "unknownOriginal": 0,
     "location": "南投縣鹿谷鄉・鳳凰自然教育園區",
-    "adultOtherExact": 6
+    "adultOtherExact": 6,
+    "coverThumb": "photos/35/5d4fdd3a2d0dbd14-s.jpg"
   }
 ];
 window.SMALL_GATHERINGS = [
