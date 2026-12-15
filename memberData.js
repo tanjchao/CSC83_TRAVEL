@@ -1,4 +1,4 @@
-// CSC83 V1.0.3 attendance editor; yes=attended, no=absent.
+// CSC83 V1.0.7 attendance editor; yes=attended, no=absent.
 window.MEMBER_DATA = [
   {
     "id": "m01",
@@ -2277,8 +2277,8 @@ window.MEMBER_DATA = [
       "12": "yes",
       "13": "no",
       "14": "no",
-      "15": "no",
-      "16": "no",
+      "15": "yes",
+      "16": "yes",
       "17": "no",
       "18": "yes",
       "19": "yes",
