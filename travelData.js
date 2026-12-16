@@ -5649,9 +5649,9 @@ window.TRAVEL_DATA = [
       "婚禮聚會"
     ],
     "host": "小麥+郁茹",
-    "adults": 28,
+    "adults": 30,
     "kids": 10,
-    "total": 38,
+    "total": 40,
     "rawCount": "",
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg",
     "notes": [
