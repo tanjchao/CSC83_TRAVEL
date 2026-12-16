@@ -5641,17 +5641,17 @@ window.TRAVEL_DATA = [
     "short": "郁茹婚禮",
     "year": 2009,
     "date": "2009-11-21",
-    "end": null,
-    "days": null,
-    "duration": "待確認",
-    "county": "新竹（縣市待確認）",
+    "end": "2009-11-22",
+    "days": 2,
+    "duration": "2",
+    "county": "新竹",
     "tags": [
       "婚禮聚會"
     ],
     "host": "小麥+郁茹",
-    "adults": null,
-    "kids": null,
-    "total": null,
+    "adults": 28,
+    "kids": 10,
+    "total": 38,
     "rawCount": "",
     "source": "文服出遊列表.xlsx；Takeout::Takeout/雲端硬碟/csc383/文服出遊 - 副本/PUBLISHED/no-24-2015nian6yue6-7ri/1a4f45aabf8e23093651b686145e5c46.jpg",
     "notes": [
@@ -5851,7 +5851,8 @@ window.TRAVEL_DATA = [
     "confirmedOriginal": 0,
     "confirmedOther": 0,
     "unknownOriginal": 0,
-    "coverThumb": "photos/17/p-mxpeww7y-43aj503m-s.jpg"
+    "coverThumb": "photos/17/p-mxpeww7y-43aj503m-s.jpg",
+    "location": "新竹"
   },
   {
     "id": 18,
